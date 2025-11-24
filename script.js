@@ -11,17 +11,17 @@ document.addEventListener('DOMContentLoaded', function() {
     // ============================================
 
     const studentData = {
-        name: 'Juan Carlos Pérez González',
-        code: 'U20201234',
-        career: 'Ingeniería de Sistemas',
-        location: 'Lima, Perú',
+        name: 'Jhonatan Fabrizio Navarro Lopez',
+        code: 'U23215314',
+        career: 'Ingeniería de Sistemas e Informatica',
+        location: 'Chimbote, Perú',
         links: {
-            github: 'https://github.com/usuario',
+            github: 'https://github.com/CHEROKAGOD',
             linkedin: 'https://linkedin.com/in/usuario',
             portfolio: 'https://miportafolio.com',
             email: 'mailto:u20201234@utp.edu.pe',
             cv: 'documents/cv.pdf',
-            instagram: 'https://instagram.com/usuario'
+            instagram: 'https://instagram.com/jhonatan_nav'
         }
     };
 
