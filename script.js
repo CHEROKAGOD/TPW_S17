@@ -16,10 +16,10 @@ document.addEventListener('DOMContentLoaded', function() {
         career: 'Ingeniería de Sistemas e Informatica',
         location: 'Chimbote, Perú',
         links: {
-            github: 'https://github.com/CHEROKAGOD',
-            linkedin: 'https://linkedin.com/in/usuario',
+            github: 'https://github.com/JhonatanNav6',
+            linkedin: 'https://www.linkedin.com/in/jhonatan-fabrizio-navarro-lopez-46783839a/',
             portfolio: 'https://miportafolio.com',
-            email: 'mailto:u20201234@utp.edu.pe',
+            email: 'mailito:U23215314@utp.edu.pe',
             cv: 'documents/cv.pdf',
             instagram: 'https://instagram.com/jhonatan_nav'
         }
